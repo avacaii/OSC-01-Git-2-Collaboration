@@ -1,1 +1,1 @@
-max_speed_pct=30
+max_speed_pct=40
